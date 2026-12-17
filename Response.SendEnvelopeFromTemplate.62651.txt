@@ -12,7 +12,7 @@
     "RecipientList": [
         {
             "RecipientName": "Administrator",
-            "RecipientEmail": "zaid.el-hoiydi_tc@frama.com",
+            "RecipientEmail": "zaid.el-hoiydi_tc@somecompany.com",
             "Order": 2,
             "Type": "Signer",
             "DeliveryMode": null,
@@ -23,7 +23,7 @@
         },
         {
             "RecipientName": "Renter",
-            "RecipientEmail": "timgat@gmail.com",
+            "RecipientEmail": "SomeEmail@email.com",
             "Order": 1,
             "Type": "Signer",
             "DeliveryMode": null,
